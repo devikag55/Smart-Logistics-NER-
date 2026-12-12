@@ -186,5 +186,4 @@ Hackathon: Smart India Hackathon 2026
 Problem Statement ID: SIH26002
 GitHub Repository:https://github.com/devikag55/Smart-Logistics-NER-
 
--
 
