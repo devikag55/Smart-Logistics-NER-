@@ -184,6 +184,6 @@ Configure the required environment variables and MongoDB connection before runni
 Project: AI-Based Smart Logistics and Accessibility Intelligence Platform for North Eastern Region (NER)
 Hackathon: Smart India Hackathon 2026
 Problem Statement ID: SIH26002
-GitHub Repository:https://github.com/devikag55/Smart-Logistics-NER-
+GitHub Repository:https://github.com/devikag55/Smart-Logistics-NER- 
 
 
